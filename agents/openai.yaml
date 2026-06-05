@@ -1,0 +1,7 @@
+interface:
+  display_name: "X账号运营陪跑"
+  short_description: "陪跑X账号增长、内容发布、抱团互助与数据复盘"
+  default_prompt: "Use $x-account-growth-coach to plan my next 7 days of X account growth and content operations."
+
+policy:
+  allow_implicit_invocation: true
